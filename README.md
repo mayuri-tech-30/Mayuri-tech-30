@@ -1,16 +1,35 @@
-## Hi there 👋
+Hi, I'm Mayuri Markad 👋
 
-<!--
-**mayuri-tech-30/Mayuri-tech-30** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 BCS Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub Profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 I'm pursuing Bachelor of Computer Science (BCS).
+
+🌱 Currently Learning
+
+- Python
+- HTML & CSS
+- JavaScript
+- Data Structures
+
+🛠️ Skills
+
+- Python
+- HTML
+- CSS
+- JavaScript
+
+🚀 Goals
+
+- Improve my coding skills
+- Build real-world projects
+- Explore new technologies
+
+📌 About Me
+
+- Passionate about Technology
+- Interested in Web Development
+- Always ready to learn something new
+
+Thanks for visiting my profile! 😊
