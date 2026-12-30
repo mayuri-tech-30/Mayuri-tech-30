@@ -1,4 +1,4 @@
-Hi, I'm Mayuri Markad 👋
+  Hi, I'm Mayuri Markad 👋
 
 💻 BCS Student | Aspiring Software Developer
 
